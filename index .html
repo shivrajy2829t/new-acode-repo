@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="cyan" >
+ <!-- <div>
+  <form id="log" >
+    <fieldset>
+      <legend><h1>Log in</h1></legend>
+      <label>User name</label><br>
+      <label>
+        <input type="text" value="user name">
+      </label><br>
+      <label>user password</label><br>
+      <label>
+        <input type="password" >
+     
+      </label>
+      <label>
+        <button type="submit" onclick="window.print()">print</button>
+      </label>
+    </fieldset>
+  </form>
+  </div>-->
+  
+  
+  <button type="button" onclick="myfunction()">click me!</button>
+  <p id="show"></p>
+  <script>
+    function myfunction(){ 
+    let myName = prompt("inter your name");
+      document.getElementById("show").innerHTML = "hello"+myName;
+   }
+  </script>
+</body>
+</html>

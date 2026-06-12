@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+  <div id="login-box">
+    <h2>creat a account</h2>
+    <input type="text" id="username" placeholder="username">
+    <input type="password"id="password" placeholder="password">
+    <button onclick="login()">login</button>
+    <div id="errorMsg"></div>
+  </div>
+<script>
+  function login(){
+    const user = document.getElementById("username").valiue;
+        const pass = document.getElementById("password").valiue;
+    const Error = document.getElementById("errorMsg");
+if(user||pass){
+  errorMsg.style.display = "block";
+  errorMsg.innertext = "all field are required"
+  return;
+}
+errorMsg.style.display = "none";
+alert("account login successfully")
+  }
+  
+</script>
+</body>
+</html>
